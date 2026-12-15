@@ -19,6 +19,7 @@
 
 ```bash
 npm ci
+npm ci --prefix server   # the server has its own packages
 npm run lint
 npm test
 npm run test:e2e   # Playwright, before UI changes
